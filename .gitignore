@@ -4,3 +4,17 @@ TRASH/
 *.png
 *.py
 cara_memasak_mie_enak.txt
+god eye view key.txt
+
+# Website company profile assets
+!assets/
+!assets/plates/
+!assets/portfolio/
+!assets/**/*.png
+
+# Local impeccable build/review cache
+.impeccable/build/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/config.local.json
